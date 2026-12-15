@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Campus Stationery</h1>
+        <p>Your one-stop shop for all things stationery served from my laptop!</p >
+                  <nav>
+            <a href="index.html">商店</a >
+            <a href="about.html">关于我们</a >
+        </nav>  
+    </header>
+
+    <main>
+        <h2>Today's Products</h2>
+        </div>
+        <div class="product-grid">
+    <article class="item">
+        <span role="img" aria-label="notebook">📓</span>
+        <h3>Notebook</h3>
+        <p>¥12</p >
+        <button class="add" data-name="Notebook" data-price="12">Add</button>
+    </article>
+
+    <article class="item">
+        <span role="img" aria-label="ruler">📏</span>
+        <h3>Ruler</h3>
+        <p>¥8</p >
+        <button class="add" data-name="Ruler" data-price="8">Add</button>
+    </article>
+
+    <article class="item">
+        <span role="img" aria-label="pens">🖊️</span>
+        <h3>Pens (3)</h3>
+        <p>¥6</p >
+        <button class="add" data-name="Pens (3)" data-price="6">Add</button>
+    </article>
+
+    <article class="item wide-item">
+        <span role="img" aria-label="printer">🖨️</span>
+        <h3>Printing (50 pages)</h3>
+        <p>¥15</p >
+        <button class="add" data-name="Printing (50 pages)" data-price="15">Add</button>
+    </article>
+
+</div>
+</div>
+
+<div class="order-box">
+  <h2>Your Order</h2>
+    <ul id="order-list">
+        <li class="empty">Nothing added yet.</li>
+    </ul>
+    <p>Total: ¥<span id="total">0</span></p >
+    <button type="button" id="clear" class="secondary">Clear order</button>
+            <form id="order-form">
+            <label for="name">您的姓名</label>
+            <input type="text" id="name" name="name" maxlength="30" required>
+
+            <label for="pickup">取货时间</label>
+            <select id="pickup" name="pickup" required>
+                <option value="">选择时间</option>
+                <option value="12:00">12:00</option>
+                <option value="12:15">12:15</option>
+                <option value="12:30">12:30</option>
+                <option value="12:45">12:45</option>
+            </select>
+
+            <button type="submit">下单</button>
+              <p id="message" hidden></p >
+            </div>
+
+            </main>
+        </form>
+
+        <p id="message" hidden></p >
+    </main>
+    
+
+    <footer>
+        <p>Campus Stationery, Library ground floor · Open 8:30 to 17:30</p >
+    </footer>
+<script src="script.js"></script>
+</body>
+    
+</body>
+</html>

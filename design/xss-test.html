@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safe vs unsafe output test</title>
+</head>
+<body>
+  <h1>Safe vs unsafe output</h1>
+
+  <label for="input">Type a name:</label>
+  <input type="text" id="input">
+  <button id="show">Show it</button>
+
+  <h2>1. Using textContent (safe)</h2>
+  <p id="safe" style="background: #E3F4E8; padding: 12px;"></p >
+
+  <h2>2. Using innerHTML (unsafe)</h2>
+  <p id="unsafe" style="background: #FBE4E4; padding: 12px;"></p >
+
+  <script>
+    document.querySelector("#show").addEventListener("click", function () {
+      const typed = document.querySelector("#input").value;
+
+      document.querySelector("#safe").textContent = "Thanks " + typed + "!";
+      document.querySelector("#unsafe").innerHTML = "Thanks " + typed + "!";
+    });
+  </script>
+</body>
+</html>
